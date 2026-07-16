@@ -1,0 +1,17 @@
+# Report Notes
+- Introduction 
+  - Overview of the system and its place in the landscape, more in depth than CW1
+  - **While we don't cover much more of this in the intro, we scatter it throughout. For example, the deep investigation into the website's design patterns, company history and a survey of competitors. Hence, this point is fulfilled.**
+- Involved stakeholders
+  - For each ethical issue
+  - How it impacts each stakeholder, identify dilemmas, add new perspectives/examples coming from CW1
+- Analysis w/ SE Code of Ethics
+  - Examine key ethical themes (privacy, accountability, fairness, etc) related to the system
+  - Use the SE Code of Ethics as the guide
+  - How does the software *align with* or *diverge* from industry-specific ethical standards?
+- Apply selected ethical theories (when needed, but best to include anyway imo)
+  - The 5 framework analysis from class?
+  - Apply to the most unsolved ethical dilemmas, I imagine in this case it would be the open source takeover issue
+- Critical Reflection
+  - Reflect on how SE Code of Ethics and ethical theories influence understanding of ethical issues, explain conflicting insights between these two approaches and how they shape perspective on professional responsibilities.
+- Recommendations for improving ethical standing
